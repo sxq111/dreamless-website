@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dreamless — Hangzhou Kuangmeng Technology Co., Ltd.</title>
+  <meta
+    name="description"
+    content="Hangzhou Kuangmeng Technology Co., Ltd. (Dreamless) specializes in Mobile App Development, Mobile Game Development, WeChat Mini-Programs, and WeChat Mini-Games."
+  />
+  <meta property="og:title" content="Dreamless — Hangzhou Kuangmeng Technology Co., Ltd." />
+  <meta
+    property="og:description"
+    content="Mobile Apps, Mobile Games, WeChat Mini-Programs, and WeChat Mini-Games engineered in Hangzhou."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://dreamless.cn/" />
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Dreamless Home">
+        <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+          <rect width="64" height="64" rx="16" fill="#0F172A" />
+          <path d="M20 18H31C40.3888 18 48 24.268 48 32C48 39.732 40.3888 46 31 46H20V18Z" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" />
+          <circle cx="31" cy="32" r="5" fill="#3B82F6" />
+        </svg>
+        <span>Dreamless</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#services">
+          <span data-lang="en">Services</span>
+          <span data-lang="zh">核心业务</span>
+        </a>
+        <a href="#approach">
+          <span data-lang="en">Capabilities</span>
+          <span data-lang="zh">研发优势</span>
+        </a>
+        <a href="#about">
+          <span data-lang="en">About</span>
+          <span data-lang="zh">关于我们</span>
+        </a>
+        <a href="#contact">
+          <span data-lang="en">Contact</span>
+          <span data-lang="zh">联系我们</span>
+        </a>
+        <a href="privacy.html">
+          <span data-lang="en">Privacy</span>
+          <span data-lang="zh">隐私政策</span>
+        </a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn active" data-set-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-set-lang="zh">中文</button>
+        </div>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Toggle menu"
+          aria-expanded="false"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#services">
+        <span data-lang="en">Services</span>
+        <span data-lang="zh">核心业务</span>
+      </a>
+      <a href="#approach">
+        <span data-lang="en">Capabilities</span>
+        <span data-lang="zh">研发优势</span>
+      </a>
+      <a href="#about">
+        <span data-lang="en">About</span>
+        <span data-lang="zh">关于我们</span>
+      </a>
+      <a href="#contact">
+        <span data-lang="en">Contact</span>
+        <span data-lang="zh">联系我们</span>
+      </a>
+      <a href="privacy.html">
+        <span data-lang="en">Privacy Policy</span>
+        <span data-lang="zh">隐私政策</span>
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            <span data-lang="en">Hangzhou Kuangmeng Technology Co., Ltd.</span>
+            <span data-lang="zh">杭州旷梦科技有限公司 · Dreamless</span>
+          </div>
+
+          <h1>
+            <span data-lang="en">Building Focused Mobile Apps, Games &amp; Mini-Programs.</span>
+            <span data-lang="zh">专注移动应用、精品游戏与小程序研发。</span>
+          </h1>
+
+          <p class="hero-lead">
+            <span data-lang="en">
+              Dreamless is an independent software and interactive entertainment studio based in Hangzhou. We design, engineer, and publish reliable mobile applications, mobile games, and WeChat mini-programs for users worldwide.
+            </span>
+            <span data-lang="zh">
+              杭州旷梦科技有限公司（Dreamless）是一家立足杭州的独立软件与互动娱乐研发团队，致力于打造体验流畅、设计克制的移动 App、手机游戏、微信小程序与微信小游戏产品。
+            </span>
+          </p>
+
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary">
+              <span data-lang="en">Contact Us</span>
+              <span data-lang="zh">联系合作</span>
+            </a>
+            <a href="#services" class="btn btn-secondary">
+              <span data-lang="en">Explore Services</span>
+              <span data-lang="zh">了解业务</span>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="meta-item">
+              <span class="meta-label">
+                <span data-lang="en">Platforms</span>
+                <span data-lang="zh">覆盖平台</span>
+              </span>
+              <span class="meta-value">iOS · Android · WeChat</span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">
+                <span data-lang="en">Focus</span>
+                <span data-lang="zh">核心方向</span>
+              </span>
+              <span class="meta-value">
+                <span data-lang="en">Apps, Games &amp; Mini-Programs</span>
+                <span data-lang="zh">App · 手游 · 小程序 · 小游戏</span>
+              </span>
+            </div>
+            <div class="meta-item">
+              <span class="meta-label">
+                <span data-lang="en">Headquarters</span>
+                <span data-lang="zh">公司所在地</span>
+              </span>
+              <span class="meta-value">
+                <span data-lang="en">Hangzhou, Zhejiang, China</span>
+                <span data-lang="zh">中国 · 浙江省杭州市</span>
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">
+            <span data-lang="en">What We Do</span>
+            <span data-lang="zh">核心业务</span>
+          </span>
+          <h2>
+            <span data-lang="en">Four Core Development Pillars</span>
+            <span data-lang="zh">四大核心研发领域</span>
+          </h2>
+          <p>
+            <span data-lang="en">
+              From product architecture and interactive polish to global store release, we cover the complete lifecycle of modern mobile software and games.
+            </span>
+            <span data-lang="zh">
+              从产品原型架构、交互打磨到海内外应用商店合规上架，提供完整的移动软件与游戏研发能力。
+            </span>
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <!-- Service 1: Mobile App Development -->
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="6" y="2" width="12" height="20" rx="2.5" />
+                <line x1="12" y1="18" x2="12.01" y2="18" />
+              </svg>
+            </div>
+            <h3>
+              <span data-lang="en">Mobile App Development</span>
+              <span data-lang="zh">App 开发</span>
+            </h3>
+            <p>
+              <span data-lang="en">
+                Native and cross-platform iOS &amp; Android applications engineered for fast startup, clean interfaces, and dependable stability across diverse devices.
+              </span>
+              <span data-lang="zh">
+                面向 iOS 与 Android 平台的原生及跨平台应用研发，注重启动速度、界面质感与多机型稳定性，支持全球应用商店发布。
+              </span>
+            </p>
+            <ul class="pill-list">
+              <li>iOS</li>
+              <li>Android</li>
+              <li>Google Play &amp; App Store</li>
+            </ul>
+          </article>
+
+          <!-- Service 2: Mobile Game Development -->
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="6" width="20" height="12" rx="4" />
+                <line x1="6" y1="12" x2="10" y2="12" />
+                <line x1="8" y1="10" x2="8" y2="14" />
+                <circle cx="15.5" cy="11" r="0.8" fill="currentColor" />
+                <circle cx="17.5" cy="13" r="0.8" fill="currentColor" />
+              </svg>
+            </div>
+            <h3>
+              <span data-lang="en">Mobile Game Development</span>
+              <span data-lang="zh">手机游戏开发</span>
+            </h3>
+            <p>
+              <span data-lang="en">
+                Original casual, puzzle, and interactive mobile games built with modern real-time engines, responsive physics, tactile feedback, and smooth frame rates.
+              </span>
+              <span data-lang="zh">
+                基于现代跨平台游戏引擎打造休闲、益智与创意互动手游，兼顾流畅帧率、精致视觉反馈与长线可玩性。
+              </span>
+            </p>
+            <ul class="pill-list">
+              <li>Casual &amp; Puzzle</li>
+              <li>Cross-Platform Engine</li>
+              <li>60 FPS Optimization</li>
+            </ul>
+          </article>
+
+          <!-- Service 3: WeChat Mini-Program Development -->
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="8" height="8" rx="2" />
+                <rect x="13" y="3" width="8" height="8" rx="2" />
+                <rect x="3" y="13" width="8" height="8" rx="2" />
+                <rect x="13" y="13" width="8" height="8" rx="2" />
+              </svg>
+            </div>
+            <h3>
+              <span data-lang="en">WeChat Mini-Program Development</span>
+              <span data-lang="zh">微信小程序开发</span>
+            </h3>
+            <p>
+              <span data-lang="en">
+                Lightweight, instant-access WeChat mini-programs tailored for productivity tools, digital services, and business workflows with seamless user journeys.
+              </span>
+              <span data-lang="zh">
+                即用即走的轻量化微信小程序解决方案，涵盖效率工具、内容服务与商业场景，打通微信生态能力与流畅交互体验。
+              </span>
+            </p>
+            <ul class="pill-list">
+              <li>WeChat Ecosystem</li>
+              <li>Cloud Services</li>
+              <li>Fast Loading</li>
+            </ul>
+          </article>
+
+          <!-- Service 4: WeChat Mini-Game Development -->
+          <article class="card">
+            <div class="card-icon" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+              </svg>
+            </div>
+            <h3>
+              <span data-lang="en">WeChat Mini-Game Development</span>
+              <span data-lang="zh">微信小游戏开发</span>
+            </h3>
+            <p>
+              <span data-lang="en">
+                High-efficiency HTML5 and WeChat mini-games crafted for compact bundle sizes, rapid first-frame launch, and engaging social play loops.
+              </span>
+              <span data-lang="zh">
+                面向微信小游戏平台的轻量化游戏研发，针对首包体积、冷启动速度、内存占用与社交分享玩法进行深度优化。
+              </span>
+            </p>
+            <ul class="pill-list">
+              <li>Instant Play</li>
+              <li>Lightweight Bundle</li>
+              <li>Social Mechanics</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering Capabilities -->
+    <section id="approach" class="section section-subtle">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">
+            <span data-lang="en">How We Build</span>
+            <span data-lang="zh">研发理念</span>
+          </span>
+          <h2>
+            <span data-lang="en">Craftsmanship &amp; Reliability First</span>
+            <span data-lang="zh">以工程品质与体验打磨为核心</span>
+          </h2>
+          <p>
+            <span data-lang="en">
+              We focus on clean architecture, measurable performance, and transparent privacy standards across every release.
+            </span>
+            <span data-lang="zh">
+              每一款产品都坚持清晰的架构设计、可量化的性能表现，以及公开透明的数据与隐私合规标准。
+            </span>
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <div class="pillar-card">
+            <div class="pillar-num">01</div>
+            <h3>
+              <span data-lang="en">End-to-End Delivery</span>
+              <span data-lang="zh">全周期产品落地</span>
+            </h3>
+            <p>
+              <span data-lang="en">
+                From concept prototyping, UI/UX design, and client-server engineering to automated testing and store compliance.
+              </span>
+              <span data-lang="zh">
+                覆盖概念原型、UI/UX 设计、前后端及游戏客户端研发、多端测试到应用商店审核发布的完整流程。
+              </span>
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-num">02</div>
+            <h3>
+              <span data-lang="en">Performance &amp; Polish</span>
+              <span data-lang="zh">细节与性能并重</span>
+            </h3>
+            <p>
+              <span data-lang="en">
+                Careful attention to frame pacing, memory footprint, battery efficiency, and responsive interactions on every screen size.
+              </span>
+              <span data-lang="zh">
+                关注帧率稳定性、内存占用、加载耗时与细腻动效，确保在不同分辨率与中低端设备上同样流畅运行。
+              </span>
+            </p>
+          </div>
+
+          <div class="pillar-card">
+            <div class="pillar-num">03</div>
+            <h3>
+              <span data-lang="en">Privacy &amp; Compliance</span>
+              <span data-lang="zh">隐私与平台合规</span>
+            </h3>
+            <p>
+              <span data-lang="en">
+                Built to meet Apple App Store, Google Play, and WeChat platform policies with minimal data collection and clear user controls.
+              </span>
+              <span data-lang="zh">
+                遵循 Apple App Store、Google Play 及微信平台规范，坚持最小化数据采集原则与清晰透明的用户隐私保护。
+              </span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About & Company Profile -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-copy">
+            <span class="section-tag">
+              <span data-lang="en">About Us</span>
+              <span data-lang="zh">关于我们</span>
+            </span>
+            <h2 style="margin: 0 0 16px; font-size: clamp(1.625rem, 3vw, 2.125rem); letter-spacing: -0.025em; line-height: 1.25;">
+              <span data-lang="en">Hangzhou Kuangmeng Technology Co., Ltd.</span>
+              <span data-lang="zh">杭州旷梦科技有限公司</span>
+            </h2>
+            <p>
+              <span data-lang="en">
+                Operating under the brand <strong>Dreamless</strong> (<code>dreamless.cn</code>), Hangzhou Kuangmeng Technology Co., Ltd. is a technology company registered in Yuhang District, Hangzhou, Zhejiang Province, China.
+              </span>
+              <span data-lang="zh">
+                <strong>杭州旷梦科技有限公司</strong>（英文名：Hangzhou Kuangmeng Technology Co., Ltd.，品牌名：<strong>Dreamless</strong>）注册于中国浙江省杭州市余杭区，是一家专注于移动软件与应用游戏研发的科技企业。
+              </span>
+            </p>
+            <p>
+              <span data-lang="en">
+                Our team focuses on crafting intuitive mobile apps, engaging mobile games, and lightweight WeChat mini-programs &amp; mini-games. We value thoughtful engineering, clean visual design, and long-term support for every product we ship.
+              </span>
+              <span data-lang="zh">
+                我们的核心业务涵盖微信小程序开发、App 开发、微信小游戏开发与手机游戏开发。团队坚持务实严谨的工程文化与清爽克制的视觉审美，持续面向海内外用户推出高质量数字产品。
+              </span>
+            </p>
+          </div>
+
+          <aside class="info-panel" aria-label="Company Information">
+            <h3>
+              <span data-lang="en">Corporate Information</span>
+              <span data-lang="zh">企业主体信息</span>
+            </h3>
+            <dl class="info-list">
+              <div class="info-row">
+                <dt>
+                  <span data-lang="en">Legal Entity Name</span>
+                  <span data-lang="zh">英文法定名称</span>
+                </dt>
+                <dd>Hangzhou Kuangmeng Technology Co., Ltd.</dd>
+              </div>
+              <div class="info-row">
+                <dt>
+                  <span data-lang="en">Chinese Legal Name</span>
+                  <span data-lang="zh">中文法定名称</span>
+                </dt>
+                <dd>杭州旷梦科技有限公司</dd>
+              </div>
+              <div class="info-row">
+                <dt>
+                  <span data-lang="en">Brand &amp; Website</span>
+                  <span data-lang="zh">品牌与官网</span>
+                </dt>
+                <dd>Dreamless · <a href="https://dreamless.cn">https://dreamless.cn</a></dd>
+              </div>
+              <div class="info-row">
+                <dt>
+                  <span data-lang="en">Registered Address</span>
+                  <span data-lang="zh">注册地址</span>
+                </dt>
+                <dd>
+                  <span data-lang="en">Room 3535, Building 4, Xixi Letiancheng, Wuchang Subdistrict, Yuhang District, Hangzhou, Zhejiang, China</span>
+                  <span data-lang="zh">浙江省杭州市余杭区五常街道西溪乐天城4幢3535室</span>
+                </dd>
+              </div>
+              <div class="info-row">
+                <dt>
+                  <span data-lang="en">Official Email</span>
+                  <span data-lang="zh">官方联系邮箱</span>
+                </dt>
+                <dd><a href="mailto:contact@dreamless.cn">contact@dreamless.cn</a></dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section section-subtle">
+      <div class="container">
+        <div class="contact-box">
+          <div>
+            <span class="section-tag">
+              <span data-lang="en">Get in Touch</span>
+              <span data-lang="zh">联系我们</span>
+            </span>
+            <h2>
+              <span data-lang="en">Business Inquiries &amp; User Support</span>
+              <span data-lang="zh">商务合作与用户支持</span>
+            </h2>
+            <p>
+              <span data-lang="en">
+                For product support, business partnerships, or compliance inquiries, please reach out to our team via email. We typically respond within 1–2 business days.
+              </span>
+              <span data-lang="zh">
+                如需产品技术支持、商务合作咨询或隐私与合规事宜沟通，欢迎发送邮件至我们的官方邮箱，我们通常会在 1–2 个工作日内回复。
+              </span>
+            </p>
+            <div class="contact-actions">
+              <a href="mailto:contact@dreamless.cn" class="btn btn-primary">
+                <span data-lang="en">Email contact@dreamless.cn</span>
+                <span data-lang="zh">发送邮件至 contact@dreamless.cn</span>
+              </a>
+              <button type="button" class="btn btn-secondary" id="copyEmailBtn">
+                <span data-lang="en">Copy Email</span>
+                <span data-lang="zh">复制邮箱</span>
+              </button>
+              <span class="copy-feedback" id="copyFeedback" role="status" aria-live="polite">
+                <span data-lang="en">Copied!</span>
+                <span data-lang="zh">已复制</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="contact-details">
+            <div>
+              <div class="contact-detail-label">
+                <span data-lang="en">Email</span>
+                <span data-lang="zh">官方邮箱</span>
+              </div>
+              <div class="contact-detail-value">
+                <a href="mailto:contact@dreamless.cn" style="color: var(--accent);">contact@dreamless.cn</a>
+              </div>
+            </div>
+            <div>
+              <div class="contact-detail-label">
+                <span data-lang="en">Company</span>
+                <span data-lang="zh">公司名称</span>
+              </div>
+              <div class="contact-detail-value">
+                Hangzhou Kuangmeng Technology Co., Ltd.<br />
+                <span style="color: var(--text-muted); font-size: 0.875rem;">杭州旷梦科技有限公司</span>
+              </div>
+            </div>
+            <div>
+              <div class="contact-detail-label">
+                <span data-lang="en">Address</span>
+                <span data-lang="zh">公司地址</span>
+              </div>
+              <div class="contact-detail-value">
+                <span data-lang="en">Room 3535, Building 4, Xixi Letiancheng, Wuchang Subdistrict, Yuhang District, Hangzhou, Zhejiang, China</span>
+                <span data-lang="zh">浙江省杭州市余杭区五常街道西溪乐天城4幢3535室</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <svg class="brand-mark" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+              <rect width="64" height="64" rx="16" fill="#0F172A" />
+              <path d="M20 18H31C40.3888 18 48 24.268 48 32C48 39.732 40.3888 46 31 46H20V18Z" stroke="#FFFFFF" stroke-width="5" stroke-linejoin="round" />
+              <circle cx="31" cy="32" r="5" fill="#3B82F6" />
+            </svg>
+            <span>Dreamless</span>
+          </a>
+          <p>
+            <span data-lang="en">
+              Hangzhou Kuangmeng Technology Co., Ltd. (杭州旷梦科技有限公司)<br />
+              Room 3535, Building 4, Xixi Letiancheng, Wuchang Subdistrict, Yuhang District, Hangzhou, Zhejiang, China
+            </span>
+            <span data-lang="zh">
+              杭州旷梦科技有限公司（Hangzhou Kuangmeng Technology Co., Ltd.）<br />
+              浙江省杭州市余杭区五常街道西溪乐天城4幢3535室
+            </span>
+          </p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#services">
+            <span data-lang="en">Services</span>
+            <span data-lang="zh">核心业务</span>
+          </a>
+          <a href="#about">
+            <span data-lang="en">About</span>
+            <span data-lang="zh">关于我们</span>
+          </a>
+          <a href="#contact">
+            <span data-lang="en">Contact</span>
+            <span data-lang="zh">联系我们</span>
+          </a>
+          <a href="privacy.html">
+            <span data-lang="en">Privacy Policy</span>
+            <span data-lang="zh">隐私政策</span>
+          </a>
+          <a href="terms.html">
+            <span data-lang="en">Terms of Service</span>
+            <span data-lang="zh">服务条款</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="year">2026</span> Hangzhou Kuangmeng Technology Co., Ltd. All rights reserved.</span>
+        <span>contact@dreamless.cn</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const STORAGE_KEY = "dreamless_lang";
+      const htmlEl = document.documentElement;
+      const buttons = document.querySelectorAll("[data-set-lang]");
+
+      function applyLang(lang) {
+        const isZh = lang === "zh";
+        htmlEl.lang = isZh ? "zh-CN" : "en";
+        document.title = isZh
+          ? "Dreamless — 杭州旷梦科技有限公司"
+          : "Dreamless — Hangzhou Kuangmeng Technology Co., Ltd.";
+        buttons.forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-set-lang") === (isZh ? "zh" : "en"));
+        });
+        try {
+          localStorage.setItem(STORAGE_KEY, isZh ? "zh" : "en");
+        } catch (e) {}
+      }
+
+      let initialLang = "en";
+      try {
+        const saved = localStorage.getItem(STORAGE_KEY);
+        if (saved === "zh" || saved === "en") initialLang = saved;
+      } catch (e) {}
+      applyLang(initialLang);
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          applyLang(btn.getAttribute("data-set-lang"));
+        });
+      });
+
+      // Mobile menu toggle
+      const menuToggle = document.getElementById("menuToggle");
+      const mobileMenu = document.getElementById("mobileMenu");
+      if (menuToggle && mobileMenu) {
+        menuToggle.addEventListener("click", function () {
+          const isOpen = mobileMenu.classList.toggle("open");
+          menuToggle.setAttribute("aria-expanded", String(isOpen));
+        });
+        mobileMenu.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            mobileMenu.classList.remove("open");
+            menuToggle.setAttribute("aria-expanded", "false");
+          });
+        });
+      }
+
+      // Copy email button
+      const copyBtn = document.getElementById("copyEmailBtn");
+      const copyFeedback = document.getElementById("copyFeedback");
+      if (copyBtn && copyFeedback) {
+        copyBtn.addEventListener("click", function () {
+          const email = "contact@dreamless.cn";
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email).then(showFeedback).catch(fallbackCopy);
+          } else {
+            fallbackCopy();
+          }
+
+          function fallbackCopy() {
+            const input = document.createElement("input");
+            input.value = email;
+            document.body.appendChild(input);
+            input.select();
+            try { document.execCommand("copy"); } catch (e) {}
+            document.body.removeChild(input);
+            showFeedback();
+          }
+
+          function showFeedback() {
+            copyFeedback.classList.add("show");
+            setTimeout(function () {
+              copyFeedback.classList.remove("show");
+            }, 2200);
+          }
+        });
+      }
+
+      // Dynamic copyright year
+      const yearEl = document.getElementById("year");
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+    })();
+  </script>
+</body>
+</html>
